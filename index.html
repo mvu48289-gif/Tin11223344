@@ -3,50 +3,28 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Web của Tuệ</title>
+  <title>Tìm kiếm tuần tự</title>
   <style>
     body {
-      font-family: system-ui, sans-serif;
-      background: #0f172a;
-      color: #f8fafc;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      min-height: 100vh;
-      margin: 0;
-      padding: 16px;
-    }
-    .card {
-      background: #1e293b;
-      padding: 24px;
-      border-radius: 16px;
-      text-align: center;
-      max-width: 360px;
-      width: 100%;
-    }
-    button {
-      margin-top: 12px;
-      padding: 10px 20px;
-      border: none;
-      border-radius: 8px;
-      background: #38bdf8;
-      color: #0f172a;
-      font-weight: bold;
+      font-family: system-ui, -apple-system, sans-serif;
+      line-height: 1.6;
+      padding: 20px;
       font-size: 16px;
+      color: #000;
+      background: #fff;
+    }
+    p {
+      margin: 8px 0;
     }
   </style>
 </head>
 <body>
-  <div class="card">
-    <h1>Xin chào!</h1>
-    <p id="msg">Đây là web đầu tiên của mình trên GitHub.</p>
-    <button onclick="doiChu()">Bấm thử đi</button>
-  </div>
-
-  <script>
-    function doiChu() {
-      document.getElementById("msg").innerText = "Chạy ngon rồi đó!";
-    }
-  </script>
+  <p>- Bước 1: Xét phần tử thứ 1 có giá trị là 12. Vì 12 ≠ 10 nên chuyển sang phần tử tiếp theo.</p>
+  <p>- Bước 2: Xét phần tử thứ 2 có giá trị là 7. Vì 7 ≠ 10 nên chuyển sang phần tử tiếp theo.</p>
+  <p>- Bước 3: Xét phần tử thứ 3 có giá trị là 4. Vì 4 ≠ 10 nên chuyển sang phần tử tiếp theo.</p>
+  <p>- Bước 4: Xét phần tử thứ 4 có giá trị là 10. Vì 10 = 10 nên thông báo “Tìm thấy” và kết thúc thuật toán.</p>
+  <p>Kết luận:</p>
+  <p>- Trong dãy số trên có số 10.</p>
+  <p>- Vị trí của số 10 là vị trí thứ 4 của dãy số.</p>
 </body>
 </html>
